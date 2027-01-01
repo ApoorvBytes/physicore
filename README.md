@@ -87,20 +87,16 @@ flowchart TD
 flowchart TB
     UI[React and TypeScript interface] --> IC[Input components]
     UI --> OCR[OCR module]
-
     IC --> PI[Problem interpretation]
     OCR --> OCRR[OCR review]
     OCRR --> PI
-
     PI --> PE[Physics engine]
     PE --> VAL[Input validation]
     PE --> FM[Physics formulas]
     PE --> CALC[Numerical calculations]
-
     VAL --> CALC
     FM --> CALC
     CALC --> RES[Structured results]
-
     RES --> SOL[Solution display]
     RES --> GP[Graph panel]
     RES --> SP[Simulation panel]
@@ -190,7 +186,7 @@ The image preprocessing module is currently a transparent placeholder: it return
 
 ## Projectile Motion
 
-For initial speed $u$, launch angle $\theta$, initial height $h$, and gravitational acceleration $g$:
+For initial speed \(u\), launch angle \(\theta\), initial height \(h\), and gravitational acceleration \(g\):
 
 **Horizontal displacement**
 
@@ -230,7 +226,7 @@ These formulas assume constant gravity and negligible air resistance. The time-o
 A projectile is launched at 20 m/s at an angle of 45 degrees.
 ```
 
-At ground level and $g = 9.81\,\text{m/s}^2$, the current solver produces approximately:
+At ground level and \(g = 9.81\,\text{m/s}^2\), the current solver produces approximately:
 
 | Result | Approximate value |
 |---|---:|
@@ -383,5 +379,7 @@ This project is licensed under the [MIT License](LICENSE).
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4B4B,25:FFB000,50:FFE600,75:36C978,100:397BFF&height=120&section=footer&text=PhysiCore&fontSize=42&fontColor=171717&fontAlignY=48" width="100%" alt="PhysiCore footer"/>
 
 **Understand the physics. See the mathematics. Explore the motion.**
+
+Made with curiosity and mathematics.
 
 </div>
