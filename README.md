@@ -32,56 +32,14 @@ Our objective is simple:
 
 ## ✨ Features
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-### ✍️ Typed Questions
-
-Enter physics problems directly and get computationally generated results.
-
-</td>
-<td width="50%" align="center">
-
-### 📷 Image-Based Input
-
-Upload a photograph of a physics question and extract its text using OCR.
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### 🧮 Mathematical Solver
-
-Use mathematical equations and computational algorithms to solve supported problems.
-
-</td>
-<td width="50%" align="center">
-
-### 📊 Graphical Visualization
-
-Represent calculated physics data using graphs and trajectory plots.
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### 🚀 Interactive Simulation
-
-Explore physical motion through simulation and visual representations.
-
-</td>
-<td width="50%" align="center">
-
-### 🧩 Modular Architecture
-
-Separate frontend, OCR, physics computation, and visualization modules.
-
-</td>
-</tr>
-</table>
+| Feature | Description |
+|---|---|
+| ✍️ **Typed Questions** | Enter physics problems directly and get computationally generated results. |
+| 📷 **Image-Based Input** | Upload a photograph of a physics question and extract its text using OCR. |
+| 🧮 **Mathematical Solver** | Use mathematical equations and computational algorithms to solve supported problems. |
+| 📊 **Graphical Visualization** | Represent calculated physics data using graphs and trajectory plots. |
+| 🚀 **Interactive Simulation** | Explore physical motion through simulation and visual representations. |
+| 🧩 **Modular Architecture** | Separate frontend, OCR, physics computation, and visualization modules. |
 
 > **Current scope:** The initial prototype focuses on projectile motion. Additional topics and advanced recognition capabilities are part of the development roadmap.
 
@@ -178,8 +136,21 @@ physicore/
 │   ├── index.css
 │   └── main.tsx
 │
+├── tests/
+│   ├── ocr.test.ts
+│   ├── projectileMotion.test.ts
+│   └── validation.test.ts
+│
+├── docs/
+│   ├── architecture.md
+│   ├── formulas.md
+│   ├── project-overview.md
+│   └── images/
+│       └── projectile-motion.svg
+│
 ├── package.json
 ├── vite.config.ts
+├── LICENSE
 └── README.md
 ```
 
@@ -198,6 +169,7 @@ A projectile launched at an angle follows a parabolic trajectory under ideal con
     alt="Projectile motion showing launch velocity, angle, maximum height and horizontal range"
   />
 </div>
+
 ### Example problem
 
 A projectile is launched with an initial velocity of **20 m/s** at an angle of **45°** above the horizontal.
@@ -256,8 +228,6 @@ $$
 
 ## 🛠️ Technology Stack
 
-<div align="center">
-
 | Technology | Application |
 |---|---|
 | <img src="https://cdn.simpleicons.org/react/61DAFB" width="24" alt="React"/> React | User interface |
@@ -269,8 +239,6 @@ $$
 | KaTeX | Equation rendering |
 | uPlot | Graph visualization |
 | Vitest | Testing |
-
-</div>
 
 ---
 
