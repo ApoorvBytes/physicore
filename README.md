@@ -192,11 +192,12 @@ The initial implementation focuses on projectile motion.
 A projectile launched at an angle follows a parabolic trajectory under ideal conditions.
 
 <div align="center">
-
-<img src="docs/images/projectile-motion.svg" width="75%" alt="Projectile motion diagram showing launch velocity, angle, trajectory, maximum height and range"/>
-
+  <img
+    src="docs/images/projectile-motion.svg"
+    width="85%"
+    alt="Projectile motion showing launch velocity, angle, maximum height and horizontal range"
+  />
 </div>
-
 ### Example problem
 
 A projectile is launched with an initial velocity of **20 m/s** at an angle of **45°** above the horizontal.
